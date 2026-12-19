@@ -1,5 +1,7 @@
 # voice-chatbot-agent-kit
 
+[![CI](https://github.com/nazaa-arch/voice-chatbot-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/voice-chatbot-agent-kit/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Template **Voice & Chatbot Agent Starter Kit** (**TypeScript / Next.js + Python**) siap pakai untuk portofolio AI Chatbot & Voice Agent Developer. Dilengkapi manajemen giliran percakapan (*voice turn state machine*), *barge-in interruption*, *tool calling router* bilingual (ID/EN), serta *Server-Sent Events (SSE)* streaming.
 
 ## Tujuan
